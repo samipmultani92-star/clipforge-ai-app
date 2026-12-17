@@ -1,0 +1,6 @@
+{
+  "name": "AI Shorts Studio",
+  "description": "Turn any phone video up to 1 hour into 10 fully edited 9:16 Shorts with animated captions, effects, music, and direct phone MP4 downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
